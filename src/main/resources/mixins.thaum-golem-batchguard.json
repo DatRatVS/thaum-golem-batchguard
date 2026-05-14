@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "datrat.thaumgolembatchguard.mixin",
+  "refmap": "mixins.thaum-golem-batchguard.refmap.json",
+  "target": "@env(DEFAULT)",
+  "mixins": [
+    "MixinAIEmptyPlace",
+    "MixinAIHomePlace",
+    "MixinAIHomeReplace",
+    "MixinAISortingPlace",
+    "MixinGolemHelper"
+  ]
+}

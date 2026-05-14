@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "thaum-golem-batchguard",
+    "name": "Thaumcraft: Golem Batch Guard",
+    "description": "Lets Thaumcraft golems retry rejected item placement with smaller carried-stack batches while preserving the carried remainder.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "",
+    "updateUrl": "",
+    "authorList": ["datrat"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": ["required-after:Thaumcraft", "after:hqm-dontvoidmyitems@[1.0.2,)"]
+  }
+]
